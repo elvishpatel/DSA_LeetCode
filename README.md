@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0219-contains-duplicate-ii) |
+| [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
 | [0977-squares-of-a-sorted-array](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/elvishpatel/DSA_LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Two Pointers
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0118-pascals-triangle) |
+| [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -89,4 +91,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
