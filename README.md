@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/elvishpatel/DSA_LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3870-count-commas-in-range](https://github.com/elvishpatel/DSA_LeetCode/tree/master/3870-count-commas-in-range) |
 ## Greedy
@@ -78,9 +79,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0118-pascals-triangle) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
