@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0217-contains-duplicate) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0118-pascals-triangle) |
@@ -103,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0322-coin-change) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
