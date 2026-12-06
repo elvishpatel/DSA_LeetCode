@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
+| [0202-happy-number](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0202-happy-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0263-ugly-number) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/elvishpatel/DSA_LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3870-count-commas-in-range](https://github.com/elvishpatel/DSA_LeetCode/tree/master/3870-count-commas-in-range) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -116,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0560-subarray-sum-equals-k) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/elvishpatel/DSA_LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
